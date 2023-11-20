@@ -1,21 +1,21 @@
-|Type|Node|Description|
+|Type|Node|Stone|
 -- | -- | --
-|Copper|FreezeNode_copper|Freezestone_copper|
-| |FreezeNode_sulphur | Node (What you Mine)|
-| |FreezeNode_gold | Node (What you Mine)|
-| |FreezeNode_iron | Node (What you Mine)|
-| |FreezeNode_silver | Node (What you Mine)|
-| |FreezeNode_tin | Node (What you Mine)|
-| |FreezeNode_stone | Node (What you Mine)|
-| |FreezeNode_uranium | Node (What you Mine)|
-| |FreezeNode_AmberGemNode | Node (What you Mine)|
-| |FreezeNode_AmethystGemNode | Node (What you Mine)|
-| |FreezeNode_AquamarineGemNode | Node (What you Mine)|
-| |FreezeNode_FancyColourDiamondGemNode | Node (What you Mine)|
-| |FreezeNode_IoliteGemNode | Node (What you Mine)|
-| |FreezeNode_JadeGemNode | Node (What you Mine)|
-| |FreezeNode_RubyGemNode | Node (What you Mine)|
-| |FreezeNode_TurquoiseGemNode | Node (What you Mine)|
+|Copper|FreezeNode_copper|Freezestone_copper|FreezeNugget_copper|
+| |FreezeNode_sulphur | Node (What you Mine)| |
+| |FreezeNode_gold | Node (What you Mine)| |
+| |FreezeNode_iron | Node (What you Mine)| |
+| |FreezeNode_silver | Node (What you Mine)| |
+| |FreezeNode_tin | Node (What you Mine)| |
+| |FreezeNode_stone | Node (What you Mine)| |
+| |FreezeNode_uranium | Node (What you Mine)| |
+| |FreezeNode_AmberGemNode | Node (What you Mine)| |
+| |FreezeNode_AmethystGemNode | Node (What you Mine)| |
+| |FreezeNode_AquamarineGemNode | Node (What you Mine)| |
+| |FreezeNode_FancyColourDiamondGemNode | Node (What you Mine)| |
+| |FreezeNode_IoliteGemNode | Node (What you Mine)| |
+| |FreezeNode_JadeGemNode | Node (What you Mine)| |
+| |FreezeNode_RubyGemNode | Node (What you Mine)| |
+| |FreezeNode_TurquoiseGemNode | Node (What you Mine)| |
 
 |Stone|Description|
 -- | --
