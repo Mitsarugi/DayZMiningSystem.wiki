@@ -1,4 +1,4 @@
-|Type|Node|Stone| | |
+|Type|Node|Stone|Nugget|Bar|
 -- | -- | -- | -- | --
 | Copper | FreezeNode_copper | Freezestone_copper | FreezeNugget_copper | FreezeBar_copper |
 | |FreezeNode_sulphur | Node (What you Mine)| | |
