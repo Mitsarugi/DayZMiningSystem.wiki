@@ -1,5 +1,5 @@
-||Node|Description|
--- | --
+|Type|Node|Description|
+-- | -- | --
 |Copper|FreezeNode_copper | This node provide Freezestone_copper|
 ||FreezeNode_sulphur | Node (What you Mine)|
 ||FreezeNode_gold | Node (What you Mine)|
