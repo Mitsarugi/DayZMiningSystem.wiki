@@ -1,7 +1,7 @@
 |Type|Node|Stone|Nugget|Bar|
 -- | -- | -- | -- | --
 | Copper | FreezeNode_copper | Freezestone_copper | FreezeNugget_copper | FreezeBar_copper |
-| |FreezeNode_sulphur | Node (What you Mine)| | |
+| Sulphur |FreezeNode_sulphur | Freezestone_sulphur | | |
 | |FreezeNode_gold | Node (What you Mine)| | |
 | |FreezeNode_iron | Node (What you Mine)| | |
 | |FreezeNode_silver | Node (What you Mine)| | |
@@ -26,7 +26,7 @@
 |Freezestone_silver | Ore Rock|
 |Freezestone_tin | Ore Rock|
 |Freezestone_uranium | Ore Rock|
-|Freezestone_sulphur | Ore Rock|
+| | Ore Rock|
 
 |Gem|Description|
 -- | --
